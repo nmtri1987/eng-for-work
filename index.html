@@ -1422,6 +1422,149 @@ button.ed-full-search-excerpt:hover{background:#F1F8FE;border-color:#7CA9C7}
 }
 </style>
 
+<style id="pb-clean-pastel-hierarchy-v2">
+/* Clear three-level selection: slim accent rails, pastel icons and quieter backgrounds. */
+#appSidebar .side-group.pb-group-active > .v4-group-heading,
+#edHomeSidebar .ed-home-group.pb-group-active > .ed-home-group-head{
+  background:#254a60!important;
+  color:#fff!important;
+  border:1px solid #6fcabb!important;
+  box-shadow:inset 4px 0 0 #8ae6d3,0 2px 10px #081a2924!important;
+  border-radius:10px!important;
+}
+#appSidebar .side-group.pb-group-active > .v4-group-heading .group-title,
+#edHomeSidebar .ed-home-group.pb-group-active > .ed-home-group-head span{
+  color:#fff!important;
+}
+#appSidebar .side-group.pb-group-active > .v4-group-heading .group-icon,
+#edHomeSidebar .ed-home-group.pb-group-active > .ed-home-group-head .ed-home-group-icon{
+  color:#173f4a!important;
+  background:#a9dec4!important;
+  border:1px solid #a9dec4!important;
+  border-radius:8px!important;
+}
+#appSidebar .side-group.pb-group-active > .v4-group-heading svg:last-child,
+#edHomeSidebar .ed-home-group.pb-group-active > .ed-home-group-head svg:last-child{color:#e7fffa!important}
+
+/* Parent level 2: lighter muted blue surface and a smaller mint rail. */
+#appSidebar .eh-subgroup.pb-sub-active > .eh-subheading,
+#edHomeSidebar .eh-subgroup.pb-sub-active > .eh-subheading{
+  background:#3e6176!important;
+  color:#fff!important;
+  border:1px solid #83b5c1!important;
+  border-radius:8px!important;
+  box-shadow:inset 3px 0 0 #a9d8f0!important;
+  font-weight:780!important;
+}
+#appSidebar .eh-subgroup.pb-sub-active > .eh-subheading .eh-subicon,
+#edHomeSidebar .eh-subgroup.pb-sub-active > .eh-subheading .eh-subicon{
+  color:#133c59!important;
+  background:#a9d8f0!important;
+  border-color:#a9d8f0!important;
+  font-weight:900!important;
+}
+#appSidebar .eh-subgroup.pb-sub-active > .eh-subheading .eh-subcount,
+#edHomeSidebar .eh-subgroup.pb-sub-active > .eh-subheading .eh-subcount{
+  background:#d9edf9!important;
+  color:#224d68!important;
+  border-radius:5px!important;
+  padding:2px 5px!important;
+  font-weight:800!important;
+}
+#appSidebar .eh-subgroup.pb-sub-active > .eh-subheading svg,
+#edHomeSidebar .eh-subgroup.pb-sub-active > .eh-subheading svg{color:#d9f3ff!important}
+
+/* Active leaf: a calm but unmistakable selection, not another dark parent panel. */
+#appSidebar .eh-subleaves .side-link.active,
+#edHomeSidebar .eh-subleaves .ed-home-item.is-current{
+  background:#446d77!important;
+  color:#fff!important;
+  border-radius:7px!important;
+  box-shadow:inset 4px 0 0 #d5fff1!important;
+  font-weight:760!important;
+}
+#appSidebar .eh-subleaves .side-link.active::before,
+#edHomeSidebar .eh-subleaves .ed-home-item.is-current .ed-home-dot{
+  background:#d5fff1!important;
+}
+/* Search = warm yellow, distinct from the mint active-reading selection. */
+#appSidebar .eh-subleaves .side-link.pb-search-hit:not(.active),
+#appSidebar .eh-subleaves .side-link.search-match-nav:not(.active),
+#edHomeSidebar .eh-subleaves .ed-home-item.is-match:not(.is-current){
+  color:#fff8e3!important;
+  background:#685a42!important;
+  box-shadow:inset 3px 0 0 #f9da77!important;
+}
+
+/* Reader: subtle hierarchy rails and matching pastel breadcrumb labels. */
+.section.pb-hier-active{
+  background:#fffdf8!important;
+  border:1px solid #c8e2df!important;
+  border-radius:18px!important;
+  box-shadow:0 6px 24px #183b4812!important;
+}
+.section.pb-hier-active > .section-head{
+  position:relative;
+  background:#f3faf8!important;
+  border:1px solid #d8e9e6!important;
+  border-left:5px solid #47aa98!important;
+  border-radius:14px!important;
+  padding:17px 18px 16px!important;
+  margin:-1px -1px 18px!important;
+  box-shadow:none!important;
+}
+.section.pb-hier-active > .section-head h2{
+  color:#175c61!important;
+  font-size:clamp(21px,2vw,29px)!important;
+  line-height:1.24!important;
+}
+.section.pb-hier-active > .section-head p{color:#506875!important}
+.section.pb-hier-active .pb-level-path{gap:7px!important;margin:0 0 12px!important}
+.pb-level-badge{
+  display:inline-flex!important;
+  gap:7px!important;
+  align-items:center!important;
+  border:1px solid transparent!important;
+  border-radius:7px!important;
+  padding:5px 9px!important;
+  font-size:10px!important;
+  font-weight:800!important;
+  line-height:1.3!important;
+  letter-spacing:.035em!important;
+  box-shadow:none!important;
+}
+.pb-level-badge.pb-level-1,
+.section.pb-hier-active .pb-level-badge.pb-level-1{
+  color:#135e56!important;
+  background:#d5f2e8!important;
+  border-color:#a6dacc!important;
+}
+.pb-level-badge.pb-level-2,
+.section.pb-hier-active .pb-level-badge.pb-level-2{
+  color:#28526b!important;
+  background:#e0f0fb!important;
+  border-color:#b8d9ef!important;
+}
+.pb-level-badge.pb-level-1::before{background:#2da486!important}
+.pb-level-badge.pb-level-2::before{background:#4e95c6!important}
+.section.pb-hier-active > .block{border-color:#d7e6e8!important}
+.section.pb-hier-active > .block > h3,
+.section.pb-hier-active > .block > .block-head h3{
+  border-left:3px solid #a9d8f0;
+  padding-left:10px;
+  color:#254966;
+}
+/* Icon-only collapse buttons never crowd the new heading. */
+.section.pb-hier-active .pb-chapter-toggle{z-index:2}
+@media(max-width:640px){
+  .section.pb-hier-active > .section-head{padding:13px 13px 12px!important}
+  .pb-level-badge{font-size:9.5px!important;padding:4px 7px!important}
+}
+@media print{
+  .section.pb-hier-active{box-shadow:none!important;background:#fff!important}
+  .section.pb-hier-active > .section-head{background:#fff!important}
+}
+</style>
 </head><body>
 <div class="ed-home-shell" id="edHomeShell">
 <div class="ed-home-backdrop" hidden="" id="edHomeBackdrop"></div>
@@ -14592,88 +14735,58 @@ window.addEventListener('afterprint',()=>{if(!printRestore)return;state.focus=pr
 <script id="pb-hierarchy-highlight-script">
 (()=>{
   const cleanText=(el)=>el?el.textContent.replace(/\s+/g,' ').trim():'';
-
-  function buildReaderMap(){
-    const map=new Map();
-    document.querySelectorAll('#appSidebar .side-group').forEach(group=>{
-      const groupTitle=cleanText(group.querySelector('.v4-group-heading .group-title')) || cleanText(group.querySelector('.v4-group-heading'));
-      group.querySelectorAll('.eh-subgroup').forEach(sub=>{
-        const subTitle=cleanText(sub.querySelector('.eh-subheading .eh-subtitle')) || cleanText(sub.querySelector('.eh-subheading'));
-        sub.querySelectorAll('.side-link[href^="#"]').forEach(link=>{
-          const id=decodeURIComponent(link.getAttribute('href').slice(1));
-          map.set(id,{groupTitle,subTitle});
-        });
+  const reader=document.getElementById('appSidebar');
+  const home=document.getElementById('edHomeSidebar');
+  const sections=[...document.querySelectorAll('section.section')];
+  const map=new Map();
+  reader?.querySelectorAll('.side-group').forEach(group=>{
+    const groupTitle=cleanText(group.querySelector('.group-title'));
+    group.querySelectorAll('.eh-subgroup').forEach(sub=>{
+      const subTitle=cleanText(sub.querySelector('.eh-subtitle'));
+      sub.querySelectorAll('a.side-link[href^="#"]').forEach(a=>{
+        try {map.set(decodeURIComponent(a.getAttribute('href').slice(1)),{groupTitle,subTitle});}catch(e){}
       });
     });
-    return map;
-  }
+  });
 
-  function injectHierarchyBadges(){
-    const readerMap=buildReaderMap();
-    document.querySelectorAll('section.section').forEach(section=>{
-      const head=section.querySelector(':scope > .section-head');
-      if(!head)return;
-      let box=head.querySelector('.pb-level-path');
-      if(!box){
-        box=document.createElement('div');
-        box.className='pb-level-path';
-        head.insertBefore(box, head.querySelector('h2'));
-      }
-      box.innerHTML='';
-      const meta=readerMap.get(section.id) || {};
-      if(meta.groupTitle){
-        const chip=document.createElement('span');
-        chip.className='pb-level-badge pb-level-1';
-        chip.textContent=meta.groupTitle;
-        box.appendChild(chip);
-      }
-      if(meta.subTitle){
-        const chip=document.createElement('span');
-        chip.className='pb-level-badge pb-level-2';
-        chip.textContent=meta.subTitle;
-        box.appendChild(chip);
-      }
+  // Build the section breadcrumb once; never rewrite text while navigating/searching.
+  sections.forEach(section=>{
+    const head=section.querySelector(':scope > .section-head');
+    const meta=map.get(section.id);
+    if(!head || !meta || head.querySelector('.pb-level-path'))return;
+    const box=document.createElement('div');box.className='pb-level-path';
+    [[meta.groupTitle,'pb-level-1'],[meta.subTitle,'pb-level-2']].forEach(([value,level])=>{
+      if(!value)return;
+      const chip=document.createElement('span');chip.className='pb-level-badge '+level;
+      chip.textContent=value;box.append(chip);
     });
+    head.insertBefore(box,head.querySelector('h2'));
+  });
+
+  function setClass(el,name,yes){if(el && el.classList.contains(name)!==!!yes)el.classList.toggle(name,!!yes);}
+  function syncTree(root,itemSelector,parentSelector){
+    if(!root)return;
+    const active=root.querySelector(itemSelector);
+    const activeSub=active?.closest('.eh-subgroup')||null;
+    const activeParent=active?.closest(parentSelector)||null;
+    root.querySelectorAll('.eh-subgroup').forEach(el=>setClass(el,'pb-sub-active',el===activeSub));
+    root.querySelectorAll(parentSelector).forEach(el=>setClass(el,'pb-group-active',el===activeParent));
   }
-
-  function syncSidebarHierarchy(){
-    document.querySelectorAll('#appSidebar .eh-subgroup.pb-sub-active, #edHomeSidebar .eh-subgroup.pb-sub-active').forEach(el=>el.classList.remove('pb-sub-active'));
-
-    const activeReaderLink=document.querySelector('#appSidebar .side-link.active') || document.querySelector('#appSidebar .side-link.search-match-nav');
-    if(activeReaderLink){
-      const sub=activeReaderLink.closest('.eh-subgroup');
-      if(sub)sub.classList.add('pb-sub-active');
-      const group=activeReaderLink.closest('.side-group');
-      if(group)group.classList.add('pb-group-active');
-    }
-
-    const activeHome=document.querySelector('#edHomeNav .ed-home-item.is-current') || document.querySelector('#edHomeNav .ed-home-item.is-match');
-    if(activeHome){
-      const sub=activeHome.closest('.eh-subgroup');
-      if(sub)sub.classList.add('pb-sub-active');
-      const group=activeHome.closest('.ed-home-group');
-      if(group)group.classList.add('pb-group-active');
-    }
+  function sync(){
+    syncTree(reader,'.side-link.active','.side-group');
+    syncTree(home,'.ed-home-item.is-current','.ed-home-group');
+    sections.forEach(section=>setClass(section,'pb-hier-active',section.classList.contains('pb-active-section')));
   }
-
-  function syncContentHierarchy(){
-    document.querySelectorAll('section.section').forEach(section=>{
-      const active=section.classList.contains('pb-active-section');
-      section.classList.toggle('pb-hier-active',active);
-    });
-  }
-
-  function refreshAll(){
-    injectHierarchyBadges();
-    syncSidebarHierarchy();
-    syncContentHierarchy();
-  }
-
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',refreshAll,{once:true});
-  else refreshAll();
-
-  const obs=new MutationObserver(()=>requestAnimationFrame(refreshAll));
-  obs.observe(document.body,{subtree:true,attributes:true,attributeFilter:['class','aria-current','aria-expanded','hidden']});
+  let pending=false;
+  function request(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;sync()})}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',request,{once:true});
+  else request();
+  document.addEventListener('click',request,true);
+  document.addEventListener('change',request,true);
+  document.addEventListener('input',request,true);
+  // Existing scripts update .active / .is-current after navigation and scrolling.
+  const observer=new MutationObserver(request);
+  [reader,home,...sections].filter(Boolean).forEach(root=>observer.observe(root,{subtree:root===reader||root===home,attributes:true,attributeFilter:['class','aria-current']}));
 })();
 </script>
 
